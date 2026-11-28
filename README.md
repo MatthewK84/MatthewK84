@@ -4,6 +4,8 @@
 
 ![System plate: flight, sensing, assurance, and quantitative intervals.](./assets/systems-plate.jpg)
 
+[Work](#01--work) · [Practice](#02--practice) · [Record](#03--record) · [Contact](#04--contact)
+
 **Lead robotics engineer.**
 
 Booz Allen Hamilton · Charlotte, North Carolina
