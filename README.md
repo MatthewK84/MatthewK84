@@ -1,12 +1,14 @@
 # Matthew Kolakowski
 
+**[Public index](https://matthewk84.grok.me)**
+
 **Lead robotics engineer.**
 
 Booz Allen Hamilton · Charlotte, North Carolina
 
 I build the software around small unmanned aircraft: flight dynamics, mission feasibility, runtime assurance, and the instruments that characterize an intercept. If a number cannot be checked, it does not ship.
 
-[LinkedIn](https://www.linkedin.com/in/datascientistmk84) · [X](https://x.com/MatthewKolakow9) · matthew.kolakowski@yahoo.com
+[matthewk84.grok.me](https://matthewk84.grok.me) · [LinkedIn](https://www.linkedin.com/in/datascientistmk84) · [X](https://x.com/MatthewKolakow9) · matthew.kolakowski@yahoo.com
 
 | Year | Degree | School |
 | --- | --- | --- |
@@ -151,6 +153,6 @@ Three kinds of problem. The same standard on each.
 
 A specific problem is the useful note. Vehicles, models, and measurements that have to hold up outside a notebook.
 
-matthew.kolakowski@yahoo.com · [LinkedIn](https://www.linkedin.com/in/datascientistmk84) · [X](https://x.com/MatthewKolakow9)
+[matthewk84.grok.me](https://matthewk84.grok.me) · matthew.kolakowski@yahoo.com · [LinkedIn](https://www.linkedin.com/in/datascientistmk84) · [X](https://x.com/MatthewKolakow9)
 
 Rev 2026.11
